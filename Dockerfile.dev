@@ -1,0 +1,22 @@
+# Development Dockerfile
+FROM node:18
+
+WORKDIR /app
+
+# Install development dependencies and tools
+COPY package*.json ./
+RUN npm install
+
+# Install nodemon for hot reloading
+RUN npm install -g nodemon
+
+# Set environment to development
+ENV NODE_ENV=development
+
+# Mount source code at runtime (don't copy it into the image)
+# This allows for hot reloading
+
+EXPOSE 3000
+
+# Use nodemon for hot reloading
+CMD ["nodemon", "--legacy-watch", "src/index.js"]

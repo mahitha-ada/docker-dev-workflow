@@ -1,0 +1,7 @@
+{
+  "watch": ["src/", "public/"],
+  "ext": "js,json,html,css",
+  "ignore": ["src/tests/"],
+  "legacyWatch": true,
+  "delay": "500"
+}

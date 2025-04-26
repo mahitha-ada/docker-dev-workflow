@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Docker Development Workflow Demo</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      h1 {
+        color: #0db7ed;
+      }
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        background-color: #0db7ed;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #0a93c2;
+      }
+      #result {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #f5f5f5;
+        border-radius: 4px;
+        min-height: 100px;
+      }
+      .user-list {
+        list-style: none;
+        padding: 0;
+      }
+      .user-list li {
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Docker Development Workflow Demo</h1>
+
+      <div class="card">
+        <h2>API Endpoints</h2>
+        <p>Test the following endpoints to see the application in action:</p>
+
+        <div>
+          <h3>Get Users</h3>
+          <p>Fetches users from the database with Redis caching</p>
+          <button id="fetchUsers">Fetch Users</button>
+        </div>
+
+        <div style="margin-top: 20px">
+          <h3>Compute Fibonacci</h3>
+          <p>CPU-intensive operation (adjust the number for complexity)</p>
+          <input type="number" id="fibNumber" value="30" min="1" max="40" />
+          <button id="computeFib">Compute</button>
+        </div>
+
+        <div style="margin-top: 20px">
+          <h3>Health Check</h3>
+          <button id="healthCheck">Check Health</button>
+        </div>
+
+        <div id="result">
+          <p>Results will appear here...</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Development Features</h2>
+        <ul>
+          <li>Hot reloading with Nodemon</li>
+          <li>PostgreSQL database with sample data</li>
+          <li>Redis caching for API responses</li>
+          <li>VS Code debugging configuration</li>
+          <li>Multi-stage Docker builds</li>
+        </ul>
+        <p>Edit the source code to see hot reloading in action!</p>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
