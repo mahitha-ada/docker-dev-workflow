@@ -1,5 +1,7 @@
 # Docker Development Workflow Demo
 
+[Cite this work](#citation) · [Report a reproduction](https://github.com/mahitha-ada/docker-dev-workflow/issues/new?template=reproduction.yml) · [Related projects](#related-projects)
+
 A comprehensive demonstration of advanced Docker development workflows for teams. This repository accompanies the article "Docker for Development Teams: Beyond the Basics" and provides a working example of the concepts discussed.
 
 ## Features
@@ -22,11 +24,10 @@ A comprehensive demonstration of advanced Docker development workflows for teams
 
 1. Clone this repository:
 
-   ````bash
-   git clone https://github.com/yourusername/docker-dev-workflow.git
-   cd docker-dev-workflow ```
-
-   ````
+   ```bash
+   git clone https://github.com/mahitha-ada/docker-dev-workflow.git
+   cd docker-dev-workflow
+   ```
 
 2. Start the development environment:
 
@@ -158,7 +159,22 @@ For convenience, use these commands:
    docker run -p 8080:3000 docker-dev-workflow:prod
    ```
 
+## Check the development loop
+
+On an isolated development machine, run `docker compose up -d` and check `curl http://localhost:3000/health`. Edit a response in `src/index.js`, follow `docker compose logs -f app` and confirm Nodemon reloads the app. Restore the edit after the check. The Compose file publishes debugging, database and cache ports and uses development credentials.
+
 ## License
 
-MIT
-EOF
+[MIT](LICENSE)
+
+## Citation
+
+[Software v1.0.0](https://github.com/mahitha-ada/docker-dev-workflow/releases/tag/v1.0.0) by Mahitha Adapa. Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
+
+Related reading by Mahitha Adapa in The Data Scientist — [Docker for Development Teams: Beyond the Basics](https://thedatascientist.com/docker-for-development-teams-beyond-the-basics/).
+
+## Related projects
+
+- [Micronaut Kafka Streams demo and chaos engineering benchmark](https://github.com/mahitha-ada/kafka-streams)
+- [Docker multi-stage builds for Go, Node.js, Python and Java](https://github.com/mahitha-ada/docker-multistage-builds)
+- [Docker performance comparison with Node.js and Apache JMeter](https://github.com/mahitha-ada/docker-performance-optimization)

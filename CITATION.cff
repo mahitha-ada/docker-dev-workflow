@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it in your work.
+type: software
+title: Docker development workflow with Node.js, PostgreSQL and Redis
+authors:
+- family-names: Adapa
+  given-names: Mahitha
+repository-code: https://github.com/mahitha-ada/docker-dev-workflow
+abstract: Run a local Node.js application with hot reload, PostgreSQL and Redis. Verify health and test changes
+  without rebuilding the development image.
+keywords:
+- docker
+- docker-compose
+- nodejs
+- postgresql
+- redis
+- hot-reload
+- development-environment
+license: MIT
+references:
+- type: blog
+  authors:
+  - family-names: Adapa
+    given-names: Mahitha
+  title: 'Docker for Development Teams: Beyond the Basics'
+  url: https://thedatascientist.com/docker-for-development-teams-beyond-the-basics/
+  year: 2025
+version: 1.0.0
+date-released: '2026-12-28'
