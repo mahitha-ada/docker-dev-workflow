@@ -169,7 +169,7 @@ On an isolated development machine, run `docker compose up -d` and check `curl h
 
 ## Citation
 
-[Software v1.0.0](https://github.com/mahitha-ada/docker-dev-workflow/releases/tag/v1.0.0) by Mahitha Adapa. Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
+[Software v1.0.1](https://github.com/mahitha-ada/docker-dev-workflow/releases/tag/v1.0.1) is maintained by [@mahitha-ada](https://github.com/mahitha-ada). Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
 
 Related reading by Mahitha Adapa in The Data Scientist — [Docker for Development Teams: Beyond the Basics](https://thedatascientist.com/docker-for-development-teams-beyond-the-basics/).
 
